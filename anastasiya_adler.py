@@ -13,6 +13,8 @@ parking_lot_2=[
 
 car_mark = ["TOY", "BMW" , "TES", "KIA" , "HYU"]
 
+
+print('hello')
 def create_parking(rows=6, cols=5):
     parking = []
     for r in range(rows):
