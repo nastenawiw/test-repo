@@ -54,6 +54,7 @@ class Card:
         if not isinstance(other, Card):
             return NotImplemented
 
+
         return (
                 self.shape == other.shape
                 and self.color == other.color
